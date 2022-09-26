@@ -1,5 +1,5 @@
-## 1-урок | Знакомство с iOS |  
-# UIKit, Foundation, UIApplication, UIViewController, Autolayout, Content hugging & content resistance, Priority of constraints, IUStackView, SnapKit.
+### 1-урок | Знакомство с iOS |  
+## UIKit, Foundation, UIApplication, UIViewController, Autolayout, Content hugging & content resistance, Priority of constraints, IUStackView, SnapKit.
 
 2-урок | UITableView, UICollectionView |  
 UIScrollView, UITableView, UICollectionView.
